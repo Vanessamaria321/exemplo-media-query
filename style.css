@@ -1,0 +1,27 @@
+/* configuração gerais */
+*{
+    margin: 0px;
+    padding: 0px;
+}
+html ,body{
+    width: 100wh;
+    height: 100vh;
+}
+header h1{
+    background-color: grey;
+    text-align: center;
+    text-shadow: 1px 2px 3px blue;
+    color: white;
+
+}
+menu{
+    background-image: linear-gradient(to right ,yellow, orange);
+    
+}
+ul{
+    display: inline-block;
+}
+li{
+    display: inline-block;
+    padding: 10px;
+}
